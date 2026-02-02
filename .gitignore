@@ -79,6 +79,11 @@ docs/_build/
 *.log
 *.swp
 
+# Runtime artifacts
+certs/
+configs/
+logs/
+
 # OS specific
 Thumbs.db
 .DS_Store
