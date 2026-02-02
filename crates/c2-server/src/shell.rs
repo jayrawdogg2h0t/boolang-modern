@@ -8,7 +8,7 @@ use tokio::io::{AsyncReadExt, AsyncWriteExt, AsyncBufReadExt, BufReader};
 use tokio::net::{TcpListener, TcpStream};
 use tokio::process::Command;
 use tokio_rustls::TlsAcceptor;
-use tracing::{error, info, warn};
+use tracing::{error, info};
 
 pub struct ReverseShellServer {
     config: ReverseShellConfig,
@@ -97,7 +97,7 @@ impl ReverseShellServer {
         }
     }
 
-    async fn process_shell<S>(mut stream: S, config: ReverseShellConfig) -> Result<()>
+    async fn process_shell<S>(stream: S, config: ReverseShellConfig) -> Result<()>
     where
         S: AsyncReadExt + AsyncWriteExt + Unpin + Send + 'static,
     {

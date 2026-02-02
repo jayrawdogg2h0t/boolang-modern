@@ -5,7 +5,7 @@ use std::fs::{self, File};
 use std::io::BufReader;
 use std::path::{Path, PathBuf};
 use std::time::SystemTime;
-use tracing::{info, warn};
+use tracing::info;
 
 pub struct CertBot {
     cert_dir: PathBuf,
