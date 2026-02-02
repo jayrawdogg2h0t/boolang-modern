@@ -15,11 +15,11 @@ domain = "shell.local"
 
 [shell]
 # Windows
-command = "powershell.exe"
-args = ["-NoProfile", "-NonInteractive"]
+# command = "powershell.exe"
+# args = ["-NoProfile", "-NonInteractive"]
 # Linux/Mac: uncomment and comment above
-# command = "/bin/bash"
-# args = ["-i"]
+command = "/bin/bash"
+args = ["-i"]
 
 [[shell.environment]]
 key = "PSExecutionPolicyPreference"

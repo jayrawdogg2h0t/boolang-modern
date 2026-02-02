@@ -15,9 +15,9 @@ domain = "c2.local"
 
 [security]
 # Auth token for C2 agents - CHANGE THIS!
-auth_token = "CHANGE-ME-SECURE-TOKEN-HERE"
+auth_token = "f115b496aec567c1754a61a7651f5c9fbeeb7e6f91d7dbbc1595d74e743299bc"
 # Base64 encoded 32-byte encryption key - CHANGE THIS!
-encryption_key = "CHANGE-ME-BASE64-KEY-HERE"
+encryption_key = "sUAdZ1s6PurqLDF5d+TG/5FXO/e7hgR+tWoIYn4rxgg="
 # Allowed IP addresses (CIDR notation)
 allowed_ips = ["0.0.0.0/0"]
 
