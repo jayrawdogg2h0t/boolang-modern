@@ -1,4 +1,5 @@
-# BooLang Modern
+# BooLang Modern \\ATTENTION!!! THERE IS NOW A NEW .NET SDK 10 RELEASE OF OG BOOLANG OUT!!!
+You can now go to github.com/boo-lang/boo and check out the newest version!!! This repo will now be archived and retired along with others I have published in my other repos! 
 
 A modern, multi-platform implementation of the Boo programming language with LSP support. 
 
